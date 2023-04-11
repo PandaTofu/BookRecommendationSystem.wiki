@@ -8,14 +8,19 @@ Welcome to the BookRecommendationSystem wiki!
 6. 所有的返回数据均遵守下面的字典数据结构
 
    {
+
     "result": true,
+
     "err_msg": [],
+
     "data": {
         "username": "test101",
         "email": "",
         "gender": 0
     }
+
    }
+
 <table>
   <tr>
     <th>参数</th>
