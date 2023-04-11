@@ -6,6 +6,7 @@ Welcome to the BookRecommendationSystem wiki!
 4. POST请求，参数均放在body里
 5. GET请求，参数均放在url里，如"http://127.0.0.1:8000/book/detail/?book_id=2"
 6. 所有的返回数据均遵守下面的字典数据结构
+
    {
     "result": true,
     "err_msg": [],
