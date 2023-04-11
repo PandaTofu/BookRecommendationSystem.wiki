@@ -143,3 +143,55 @@
     <td>性别</td>
   </tr>
 </table>
+
+### 更改密码
+* 请求地址: http://ip:port/accounts/password_change/
+* 请求方法: POST
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>是</td>
+    <td>用户的ID</td>
+  </tr>
+  <tr>
+    <td>old_password</td>
+    <td>是</td>
+    <td>当前的密码</td>
+  </tr>
+  <tr>
+    <td>new_password1</td>
+    <td>是</td>
+    <td>新密码</td>
+  </tr>
+  <tr>
+    <td>new_password2</td>
+    <td>是</td>
+    <td>确认新密码</td>
+  </tr>
+</table>  
+* 返回数据:无
+
+### 搜索用户
+* 请求地址: http://ip:port/accounts/search/
+* 请求方法: GET
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>username</td>
+    <td>是</td>
+    <td>搜索的用户名</td>
+  </tr>
+</table>  
+* 返回数据:
+数据结构为字典，返回用户对象的所有字段
