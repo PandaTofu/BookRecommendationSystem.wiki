@@ -169,3 +169,97 @@
     }
 }
 ```
+
+### 获取一本书的所有评论
+* 请求地址: http://ip:port/book_review/list/by_book/
+* 请求方法: GET
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>book_id</td>
+    <td>是</td>
+    <td>书的ID</td>
+  </tr>
+</table>  
+
+* 返回数据: 列表格式，列表中的每一项为评论对象
+* 返回结果示例：
+
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": [
+        {
+            "id": 3,
+            "text": "test comments (updated2)",
+            "date_publish": "2023-04-12T12:24:08.580Z",
+            "user_id": 40,
+            "book_id": 2,
+            "N_useful": 5,
+            "N_not_useful": 3
+        },
+        {
+            "id": 1,
+            "text": "test comments",
+            "date_publish": "2023-04-09T15:02:44.537Z",
+            "user_id": 40,
+            "book_id": 2,
+            "N_useful": 0,
+            "N_not_useful": 0
+        }
+    ]
+}
+```
+
+### 获取一个用户创建的所有评论
+* 请求地址: http://ip:port/book_review/list/by_user/
+* 请求方法: GET
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>是</td>
+    <td>用户的ID</td>
+  </tr>
+</table>  
+
+* 返回数据: 列表格式，列表中的每一项为评论对象
+* 返回结果示例：
+
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": [
+        {
+            "id": 3,
+            "text": "test comments (updated2)",
+            "date_publish": "2023-04-12T12:24:08.580Z",
+            "user_id": 40,
+            "book_id": 2,
+            "N_useful": 5,
+            "N_not_useful": 3
+        },
+        {
+            "id": 1,
+            "text": "test comments",
+            "date_publish": "2023-04-09T15:02:44.537Z",
+            "user_id": 40,
+            "book_id": 2,
+            "N_useful": 0,
+            "N_not_useful": 0
+        }
+    ]
+}
+```
