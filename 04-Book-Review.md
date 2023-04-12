@@ -88,6 +88,8 @@
 }
 ```
 
+* 注明: 用户只能修改自己的评论
+
 ### 删除评论
 * 请求地址: http://ip:port/book_review/delete/
 * 请求方法: POST
@@ -123,5 +125,47 @@
     "result": true,
     "err_msg": [],
     "data": {}
+}
+```
+
+* 注明: 用户只能删除自己的评论，管理员可以删除任意评论
+
+### 标记评论有用与否
+* 请求地址: http://ip:port/book_review/mark/
+* 请求方法: POST
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>review_id</td>
+    <td>是</td>
+    <td>待删除的评论的ID</td>
+  </tr>
+  <tr>
+    <td>useful</td>
+    <td>是</td>
+    <td>标明有用与否:useful(1), not-useful(0)</td>
+  </tr>
+</table>  
+
+* 返回数据: 字典格式，返回更新的评论对象
+* 返回结果示例：
+
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": {
+        "id": 3,
+        "text": "test comments (updated2)",
+        "user": 40,
+        "book": 2,
+        "N_useful": 5,
+        "N_not_useful": 3
+    }
 }
 ```
