@@ -53,3 +53,17 @@
   </tr>
 </table>  
 * 返回数据: 字典格式，返回的是更新后的评论对象
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": {
+        "id": 4,
+        "text": "updated comments",
+        "user": 40,
+        "book": 2,
+        "N_useful": 0,
+        "N_not_useful": 0
+    }
+}
+```
