@@ -24,5 +24,32 @@
     <td>评论的内容</td>
   </tr>
 </table>  
-* 返回数据: 字典格式
-返回的是创建的评论对象
+* 返回数据: 字典格式，返回的是创建的评论对象
+
+### 更新评论
+* 请求地址: http://ip:port/book_review/update/
+* 请求方法: POST
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>是</td>
+    <td>用户的ID</td>
+  </tr>
+  <tr>
+    <td>review_id</td>
+    <td>是</td>
+    <td>待更新的评论的ID</td>
+  </tr>
+  <tr>
+    <td>text</td>
+    <td>是</td>
+    <td>更新的评论内容</td>
+  </tr>
+</table>  
+* 返回数据: 字典格式，返回的是更新后的评论对象
