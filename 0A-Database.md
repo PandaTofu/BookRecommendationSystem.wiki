@@ -70,8 +70,8 @@
   </tr>
   <tr>
     <td>gender</td>
-    <td>choice（定义好的性别类型：0 unkonw, 1 male, 2 female）</td>
-    <td>头像（不是非常确定）</td>
+    <td>choice</td>
+    <td>性别：0 unkonw, 1 male, 2 female</td>
   </tr>
   <tr>
     <td>groups</td>
