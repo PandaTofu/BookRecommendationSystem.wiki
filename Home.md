@@ -1,12 +1,13 @@
 Welcome to the BookRecommendationSystem wiki!
 
-1. 系统使用http，不支持https
-2. 系统只支持POST和GET两种请求方式，如果选择不支持的请求方式，则返回[405 Method Not Allowed]
-3. 所有请求的格式均为form data，HTTP消息头里需设置为"application/x-www-form-urlencoded"
-4. POST请求，参数均放在body里
-5. GET请求，参数均放在url里，如"http://127.0.0.1:8000/book/detail/?book_id=2"
-6. 所有的返回数据均遵守下面的字典数据结构
+* 系统使用http，不支持https
+* 系统只支持POST和GET两种请求方式，如果选择不支持的请求方式，则返回[405 Method Not Allowed]
+* 所有请求的格式均为form data，HTTP消息头里需设置为"application/x-www-form-urlencoded"
+* POST请求，参数均放在body里
+* GET请求，参数均放在url里，如"http://127.0.0.1:8000/book/detail/?book_id=2"
+* 所有的返回数据均遵守下面的字典数据结构
 
+```json
    {
 
     "result": true,
@@ -20,7 +21,8 @@ Welcome to the BookRecommendationSystem wiki!
     }
 
    }
-
+```
+其中个字段含义为：
 <table>
   <tr>
     <th>参数</th>
