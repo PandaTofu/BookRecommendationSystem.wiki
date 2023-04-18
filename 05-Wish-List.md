@@ -191,6 +191,61 @@
 }
 ```
 
+### 获取清单中的所有书本
+* 请求地址: http://ip:port/wish_list/get_books/
+* 请求方法: GET
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>wish_list_id</td>
+    <td>是</td>
+    <td>清单的ID</td>
+  </tr>
+</table> 
+
+* 返回数据: 列表形式，列表中的每一项为书本的ID和书名
+<table>
+  <tr>
+    <th>参数</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>book_id</td>
+    <td>书本的ID</td>
+  </tr>
+<tr>
+    <td>book_name</td>
+    <td>书名</td>
+  </tr>
+</table> 
+* 返回结果示例：
+
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": [
+        {
+            "book_id": 1,
+            "book_name": "Python"
+        },
+        {
+            "book_id": 2,
+            "book_name": "Python1"
+        },
+        {
+            "book_id": 3,
+            "book_name": "Python2"
+        }
+    ]
+}
+```
+
 ### 删除愿望清单
 * 请求地址: http://ip:port/wish_list/delete/
 * 请求方法: POST
