@@ -393,3 +393,25 @@
     <td>书的热度</td>
   </tr>
 </table> 
+
+### Quote
+* 说明：Quote的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>text</td>
+    <td>Text</td>
+    <td>quote的内容</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book</td>
+    <td>书本，quote的出处</td>
+  </tr>
+</table> 
