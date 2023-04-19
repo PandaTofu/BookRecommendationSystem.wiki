@@ -1,4 +1,4 @@
-### User(用户)
+### User
 * 说明：用户模型
 * 参数:
 <table>
@@ -74,6 +74,11 @@
     <td>性别：0 unkonw, 1 male, 2 female</td>
   </tr>
   <tr>
+    <td>N_medals</td>
+    <td>int</td>
+    <td>勋章数量（读书计划打卡获得）</td>
+  </tr>
+  <tr>
     <td>groups</td>
     <td>list</td>
     <td>所属用户组</td>
@@ -82,5 +87,62 @@
     <td>user_permissions</td>
     <td>list</td>
     <td>用户权限</td>
+  </tr>
+</table> 
+
+### Book
+* 说明：图书模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>name</td>
+    <td>char</td>
+    <td>书名（最长60个字）</td>
+  </tr>
+  <tr>
+    <td>author</td>
+    <td>char</td>
+    <td>作者（最长20个字）</td>
+  </tr>
+  <tr>
+    <td>cover</td>
+    <td>image</td>
+    <td>封面</td>
+  </tr>
+  <tr>
+    <td>pages</td>
+    <td>int</td>
+    <td>书的总页数</td>
+  </tr>
+  <tr>
+    <td>price</td>
+    <td>decimal</td>
+    <td>书的价格（整数位最多3位，小数位最多2位）</td>
+  </tr>
+  <tr>
+    <td>desc</td>
+    <td>char</td>
+    <td>书内容的简介（最长200个字符）</td>
+  </tr>
+  <tr>
+    <td>genre</td>
+    <td>BookType</td>
+    <td>书的类型（关联到的另一个数据类型BookType）</td>
+  </tr>
+  <tr>
+    <td>mark</td>
+    <td>decimal</td>
+    <td>书的评分（整数位最多2位，小数位最多1位）</td>
+  </tr>
+  <tr>
+    <td>N_mark</td>
+    <td>int</td>
+    <td>打分人数</td>
   </tr>
 </table> 
