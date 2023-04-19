@@ -163,3 +163,45 @@
     <td>打分人数</td>
   </tr>
 </table> 
+
+### BookReview
+* 说明：评论模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>text</td>
+    <td>Text(类似char，只是对于html有显示方面的帮助)</td>
+    <td>评论的内容（最长60个字）</td>
+  </tr>
+  <tr>
+    <td>date_publish</td>
+    <td>DateTime</td>
+    <td>发布或更新的时间</td>
+  </tr>
+  <tr>
+    <td>user</td>
+    <td>User（关联的数据模型）</td>
+    <td>用户（API返回的时候是对象的id）</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book（关联的数据模型）</td>
+    <td>图书（API返回的时候是对象的id）</td>
+  </tr>
+  <tr>
+    <td>N_useful</td>
+    <td>int</td>
+    <td>多少人标注该评论有用</td>
+  </tr>
+  <tr>
+    <td>N_not_useful</td>
+    <td>int</td>
+    <td>多少人标注该评论无用</td>
+  </tr>
+</table> 
