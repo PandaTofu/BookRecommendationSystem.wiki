@@ -176,7 +176,7 @@
         
   <tr>
     <td>text</td>
-    <td>Text(类似char，只是对于html有显示方面的帮助)</td>
+    <td>Text（类似char，只是对于html有显示方面的帮助）</td>
     <td>评论的内容（最长60个字）</td>
   </tr>
   <tr>
@@ -272,5 +272,124 @@
     <td>is_completed</td>
     <td>bool</td>
     <td>该计划是否完成（当打卡天数等于读书计划持续的天数便完成，并获得一枚勋章）</td>
+  </tr>
+</table> 
+
+### ShoppingCartItem
+* 说明：表示图书添加到购物车关系的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>user</td>
+    <td>User</td>
+    <td>用户（一个用户一辆购物车，因此用户直接用来表明购物车）</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book</td>
+    <td>添加到购物车的书本</td>
+  </tr>
+</table> 
+
+### WishList
+* 说明：愿望清单的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>title</td>
+    <td>char</td>
+    <td>愿望清单的标题（最多60个字）</td>
+  </tr>
+  <tr>
+    <td>desc</td>
+    <td>char</td>
+    <td>描述愿望清单（最多200个字）</td>
+  </tr>
+  <tr>
+    <td>user</td>
+    <td>User</td>
+    <td>创建清单的用户</td>
+  </tr>
+</table> 
+
+### BookWishListRelationship
+* 说明：描述书本被添加到愿望清单关系的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>wish_list</td>
+    <td>WishList（关联的数据模型）</td>
+    <td>愿望清单</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book</td>
+    <td>被添加到清单的书</td>
+  </tr>
+</table> 
+
+### RankingList
+* 说明：榜单的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>name</td>
+    <td>char</td>
+    <td>榜单的名字（最多60个字）</td>
+  </tr>
+  <tr>
+    <td>desc</td>
+    <td>char</td>
+    <td>描述愿榜单（最多200个字）</td>
+  </tr>
+</table> 
+
+### BookInRankingList
+* 说明：描述书本被添加到榜单关系的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>ranking_list</td>
+    <td>RankingList（关联的数据模型）</td>
+    <td>榜单</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book</td>
+    <td>被添加到榜单的书</td>
+  </tr>
+  <tr>
+    <td>heat</td>
+    <td>int</td>
+    <td>书的热度</td>
   </tr>
 </table> 
