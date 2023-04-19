@@ -90,6 +90,23 @@
   </tr>
 </table> 
 
+### BookType
+* 说明：图书类型的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>book_type</td>
+    <td>char</td>
+    <td>书的类型（最长20个字）</td>
+  </tr>
+</table> 
+
 ### Book
 * 说明：图书模型
 * 参数:
