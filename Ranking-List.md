@@ -198,3 +198,31 @@
     ]
 }
 ```
+
+### 删除榜单
+* 请求地址: http://ip:port/ranking_list/delete/
+* 请求方法: POST
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>ranking_list_id</td>
+    <td>是</td>
+    <td>榜单的ID</td>
+  </tr>
+</table> 
+
+* 返回数据: 无
+* 返回结果示例：
+
+```json
+{
+    "result": true,
+    "err_msg": [],
+    "data": {}
+}
+```
