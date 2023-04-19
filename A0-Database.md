@@ -205,3 +205,72 @@
     <td>多少人标注该评论无用</td>
   </tr>
 </table> 
+
+### PreferenceBook
+* 说明：最喜爱书本的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>user</td>
+    <td>User</td>
+    <td>用户</td>
+  </tr>
+  <tr>
+    <td>book</td>
+    <td>Book</td>
+    <td>喜爱的书本</td>
+  </tr>
+  <tr>
+    <td>created</td>
+    <td>DateTime</td>
+    <td>创建的时间</td>
+  </tr>
+</table> 
+
+### ReadingPlan
+* 说明：读书计划的模型
+* 参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+        
+  <tr>
+    <td>book_name</td>
+    <td>char</td>
+    <td>书名</td>
+  </tr>
+  <tr>
+    <td>period_days</td>
+    <td>int</td>
+    <td>读书计划持续几天</td>
+  </tr>
+  <tr>
+    <td>pages_per_day</td>
+    <td>int</td>
+    <td>每天读多少页</td>
+  </tr>
+  <tr>
+    <td>clock_days</td>
+    <td>int</td>
+    <td>打卡多少天（）</td>
+  </tr>
+  <tr>
+    <td>last_clock_date</td>
+    <td>Date</td>
+    <td>最后一次打卡的日期（内部代码实现所需，同一天内不能重复打卡）</td>
+  </tr>
+  <tr>
+    <td>is_completed</td>
+    <td>bool</td>
+    <td>该计划是否完成（当打卡天数等于读书计划持续的天数便完成，并获得一枚勋章）</td>
+  </tr>
+</table> 
