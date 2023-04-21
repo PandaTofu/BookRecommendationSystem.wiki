@@ -9,6 +9,11 @@
     <th>说明</th>
   </tr>
   <tr>
+    <td>user</td>
+    <td>是</td>
+    <td>用户的ID</td>
+  </tr>
+  <tr>
     <td>book_name</td>
     <td>是</td>
     <td>书名</td>
