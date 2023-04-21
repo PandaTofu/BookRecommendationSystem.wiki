@@ -51,7 +51,7 @@
 ```
 ### 删除读书计划
 * 请求地址: http://ip:port//reading_plan/delete/
-* 请求方法: GET
+* 请求方法: POST
 * 请求参数:
 <table>
   <tr>
@@ -79,7 +79,7 @@
 
 ### 获取某用户所有的读书计划
 * 请求地址: http://ip:port/reading_plan/list/
-* 请求方法: POST
+* 请求方法: GET
 * 请求参数:
 <table>
   <tr>
@@ -138,7 +138,7 @@
 
 ### 读书计划打卡
 * 请求地址: http://ip:port/reading_plan/clock/
-* 请求方法: POST
+* 请求方法: GET
 * 请求参数:
 <table>
   <tr>
